@@ -1,0 +1,18 @@
+I’m building FuelConfidence (iOS SwiftUI app).
+
+Current state:
+- GPS tracking via CoreLocation
+- Persistent fuel cycle
+- Refuel-based mileage learning
+- Weighted smoothing (70/30)
+- UserDefaults storage
+
+Architecture:
+- LocationManager handles GPS
+- ContentView handles UI + refuel sheet
+- FuelState handles estimator logic
+
+Here is my latest PROJECT_LOG:
+[paste content]
+
+Continue from here.
